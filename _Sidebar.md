@@ -2,4 +2,4 @@
 
 * [Proyecto Software-Menu-Restaurante - Home](Home)
 * [Requerimientos](Requerimientos)
-* [Listado Casos de Uso](Casos de Uso)
+* [Casos de Uso](Casos de Uso)
