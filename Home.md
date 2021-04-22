@@ -1,4 +1,4 @@
-***Proyecto Software-Menu-Restaurante
+###Proyecto Software-Menu-Restaurante
 Espacio donde se encuentra la estrucutra y las fases de desarrollo del proyecto Software-Menu-Restaurante
 
 | Requerimientos | Version |
