@@ -23,4 +23,5 @@
 
 | Paso | Solucion |
 |---------|-----------|
-| N/A | N/A |
+| Uno o mas campos estan vacios | No se llenaron los campos correctamente|
+|  | Mostrar un mensaje que diga: "uno o mas campos vacios"|
