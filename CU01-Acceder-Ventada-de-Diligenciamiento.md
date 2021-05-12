@@ -23,5 +23,5 @@
 
 | Paso | Solucion |
 |---------|-----------|
-| XXXXXXX | XXXXXXX |
+| N/A | N/A |
 
