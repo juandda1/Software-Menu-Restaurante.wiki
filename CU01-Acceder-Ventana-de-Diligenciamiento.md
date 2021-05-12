@@ -3,20 +3,21 @@
 | Campo | Información |
 |---------|-----------|
 | Nombre | Acceder Ventana de Diligenciamiento | 
-| Descripcion | Mostrar una pantalla de bienvenida con el nombre del restaurante. Adicionalmente debe tener las opciones de "diligenciar pedido" y "cerrar aplicacion" |
+| Descripcion | El programa debe tener un boton que permita acceder a la ventana de diligenciamiento de pedido |
 | Datos Entrada | N/A |
 | Datos Salida | N/A |
 | Actor | Leonel Alejandro Cabanzo |
 | Requerimiento Base | RQ01 |
 | Precondicion | El usuario ejecuta el archivo .EXE para entrar en la aplicacion |
-| Poscondicion | Si presiona el boton de "diligenciar pedido" se le redirige a la ventana para llenar los datos del pedido. De lo contrario si presiona el boton "cerrar la aplicacion", esta se detiene y se cierra |
+| Poscondicion | Presionar el boton de "diligenciar pedido" se le redirige a la ventana para llenar los datos del pedido. |
 | Mock Up | NN |
  
 ### Flujo
 
 | Autor | Sistema |
 |---------|-----------|
-| XXXXXXX | XXXXXXX |
+| 1.Ejecutar la aplicacion |  |
+| 2.Seleccionar el boton "Diligenciar pedido | 3.Mostrar la ventana para diligenciar los datos del pedido  |
 
 ### Excepciones
 
