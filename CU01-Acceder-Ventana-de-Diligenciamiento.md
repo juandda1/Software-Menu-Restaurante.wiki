@@ -16,8 +16,8 @@
 
 | Autor | Sistema |
 |---------|-----------|
-| 1.Ejecutar la aplicacion |  |
-| 2.Seleccionar el boton "Diligenciar pedido | 3.Mostrar la ventana para diligenciar los datos del pedido  |
+| 1. Ejecutar la aplicacion |  |
+| 2. Seleccionar el boton "Diligenciar pedido | 3. Mostrar la ventana para diligenciar los datos del pedido  |
 
 ### Excepciones
 
