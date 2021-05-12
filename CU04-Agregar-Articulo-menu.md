@@ -1,0 +1,26 @@
+### Identificacion
+
+| Campo | Información |
+|---------|-----------|
+| Nombre | Agregar articulo menu | 
+| Descripcion | Botón de seleccionar que permita agregar el elemento al pedido actual |
+| Datos Entrada | N/A |
+| Datos Salida | N/A |
+| Actor | Leonel Alejandro Cabanzo |
+| Requerimiento Base | RQ03 |
+| Precondicion | N/A |
+| Poscondicion | N/A |
+| Mock Up | NN |
+ 
+### Flujo
+
+| Autor | Sistema |
+|---------|-----------|
+| 1. Seleccionar el boton "Continuar" | 2. Agregar el elemento al pedido actual  |
+
+
+### Excepciones
+
+| Paso | Solucion |
+|---------|-----------|
+| N/A | N/A |
