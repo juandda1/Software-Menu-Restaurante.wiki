@@ -16,3 +16,11 @@
 
 | Autor | Sistema |
 |---------|-----------|
+| 1. Ejecutar la aplicacion |  |
+| 2. Seleccionar el boton "Cerrar Aplicacion" | 3. Cerrar la aplicacion |
+
+### Excepciones
+
+| Paso | Solucion |
+|---------|-----------|
+| XXXXXXX | XXXXXXX |
