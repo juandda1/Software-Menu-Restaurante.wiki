@@ -1,3 +1,4 @@
 | Código | Nombre corto| Prioridad | 
 |----------------------|-------------------|------------------------------|
 | [CU01](CU01-Acceder-Ventada-de-Diligenciamiento) | Acceder a la ventana de diligenciamiento           | Media | 
+| [CU02](CU02-Cerrar-Aplicacion) | Cerrar aplicacion          | Media |
