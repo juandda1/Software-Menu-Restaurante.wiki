@@ -3,3 +3,4 @@
 | [CU01](CU01-Acceder-Ventada-de-Diligenciamiento) | Acceder a la ventana de diligenciamiento           | Media | 
 | [CU02](CU02-Cerrar-Aplicacion) | Cerrar aplicacion          | Media |
 | [CU03](CU03-Diligenciar-Datos-Usuario) | Diligenciar datos del usuario         | Media |
+| [CU04](CU04-Acceder-Menu) | Acceder a la ventana de menu        | Media |
