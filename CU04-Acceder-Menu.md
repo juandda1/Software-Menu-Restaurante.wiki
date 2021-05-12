@@ -2,13 +2,13 @@
 
 | Campo | Información |
 |---------|-----------|
-| Nombre | Diligenciar Datos | 
-| Descripcion | Diligenciar los siguientes datos: nombre de la persona que realiza el pedido, número de mesa y número de comensales en dicha mesa |
-| Datos Entrada | Nombre de la persona que realiza el pedido, número de mesa y número de comensales en dicha mesa |
+| Nombre | Acceder Menu | 
+| Descripcion | Contar con un botón de "continuar" para proceder con la vista del menú |
+| Datos Entrada | N/A |
 | Datos Salida | N/A |
 | Actor | Leonel Alejandro Cabanzo |
 | Requerimiento Base | RQ02 |
-| Precondicion | N/A |
+| Precondicion | Haber diligenciado todos los datos necesarios |
 | Poscondicion | N/A |
 | Mock Up | NN |
  
@@ -16,12 +16,11 @@
 
 | Autor | Sistema |
 |---------|-----------|
-| 1. Diligenciar los datos solicitados | 2. Validar que los campos de los datos esten diligenciados  |
+| 1. Seleccionar boton "Continuar"| 2. Mostrar ventana del menu  |
 
 
 ### Excepciones
 
 | Paso | Solucion |
 |---------|-----------|
-| Uno o mas campos estan vacios | No se llenaron los campos correctamente|
-|  | Mostrar un mensaje que diga: "uno o mas campos vacios"|
+| N/A | N/A |
