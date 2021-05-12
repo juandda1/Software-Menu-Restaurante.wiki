@@ -1,3 +1,3 @@
 | Código | Nombre corto| Prioridad | 
 |----------------------|-------------------|------------------------------|
-| [CU01](CU01-Mostrar-Pantalla-de-Bienvenida) | Mostrar pantalla de bienvenida            | Media | 
+| [CU01](CU01-Acceder-Ventada-de-Diligenciamiento) | Acceder a la ventana de diligenciamiento           | Media | 
