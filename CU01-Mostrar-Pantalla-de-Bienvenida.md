@@ -2,7 +2,7 @@
 
 | Campo | Información |
 |---------|-----------|
-| Nombre | Mostrar Pantalla de Bienvenida | 
+| Nombre | Acceder Ventana de Diligenciamiento | 
 | Descripcion | Mostrar una pantalla de bienvenida con el nombre del restaurante. Adicionalmente debe tener las opciones de "diligenciar pedido" y "cerrar aplicacion" |
 | Datos Entrada | N/A |
 | Datos Salida | N/A |
