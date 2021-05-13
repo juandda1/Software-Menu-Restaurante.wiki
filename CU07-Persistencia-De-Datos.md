@@ -16,7 +16,7 @@
 
 | Autor | Sistema |
 |---------|-----------|
-| 1.Diligenciar el campo "valor a pagar" | 2. Recibir el valor a pagar  |
+| 1.Presionar el boton "guardar" | 2. Guardar los datos en un archivo .txt  |
 
 
 ### Excepciones
