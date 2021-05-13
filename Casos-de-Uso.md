@@ -4,4 +4,5 @@
 | [CU02](CU02-Cerrar-Aplicacion) | Cerrar aplicacion          | Media |
 | [CU03](CU03-Diligenciar-Datos-Usuario) | Diligenciar datos del usuario         | Media |
 | [CU04](CU04-Acceder-Menu) | Acceder a la ventana de menu        | Media |
-| [CU05](CU05-Agregar-Articulo-Menu) | Agregar un articulo al menu        | Alta |
+| [CU05](CU05-Agregar-Articulo-Menu) | Agregar un articulo al menu        | Alta |}
+| [CU05](CU05-Agregar-Valor-A-Pagar) | Agregar valor a pagar       | Alta |
