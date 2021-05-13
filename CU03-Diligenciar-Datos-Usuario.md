@@ -10,7 +10,7 @@
 | Requerimiento Base | RQ02 |
 | Precondicion | N/A |
 | Poscondicion | N/A |
-| Mock Up | NN |
+| Mock Up | ![Mock-up Pantalla bienvenida (2)](https://user-images.githubusercontent.com/79289646/118174809-e75dac00-b3f4-11eb-810f-ecf09e6e6333.png) |
  
 ### Flujo
 
