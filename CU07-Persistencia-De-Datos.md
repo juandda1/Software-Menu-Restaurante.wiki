@@ -5,7 +5,7 @@
 | Nombre | Persistencia de datos | 
 | Descripcion | Agrega un boton que permite persistir los siguiente datos: nombre de la persona que realiza el pedido, número de mesa,  productos solicitados por cantidad, precio por unidad de comida/bebida, total a pagar, impuesto y propina |
 | Datos Entrada | nombre de la persona que realiza el pedido, número de mesa,  productos solicitados por cantidad, precio por unidad de comida/bebida, total a pagar, impuesto y propina |
-| Datos Salida | Archivo tipo .txt con los siguientes datos: nombre de la persona que realiza el pedido, número de mesa,  productos solicitados por cantidad, precio por unidad de comida/bebida, total a pagar, impuesto y propina|
+| Datos Salida | |
 | Actor | Leonel Alejandro Cabanzo |
 | Requerimiento Base | RQ05 |
 | Precondicion | N/A |
@@ -16,7 +16,7 @@
 
 | Autor | Sistema |
 |---------|-----------|
-| 1.Presionar el boton "guardar" | 2. Guardar los datos en un archivo .txt  |
+| 1.Presionar el boton "guardar" | 2. Guardar los datos en una base de datos  |
 
 
 ### Excepciones
