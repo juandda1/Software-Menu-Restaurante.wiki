@@ -4,8 +4,8 @@
 |---------|-----------|
 | Nombre | Realizar Comentarios | 
 | Descripcion | Agrega una seccion de comentarios en el resumen del pedido que permite realizar recomendaciones a cerca de los platos ordenados |
-| Datos Entrada | nombre de la persona que realiza el pedido, número de mesa,  productos solicitados por cantidad, precio por unidad de comida/bebida, total a pagar, impuesto y propina |
-| Datos Salida | |
+| Datos Entrada | Comentarios del usuaruio a cerca de su orden |
+| Datos Salida | N/A |
 | Actor | Leonel Alejandro Cabanzo |
 | Requerimiento Base | RQ06 |
 | Precondicion | N/A |
