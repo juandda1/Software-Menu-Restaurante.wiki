@@ -10,7 +10,8 @@
 | Requerimiento Base | RQ01 |
 | Precondicion | El usuario ejecuta el archivo .EXE para entrar en la aplicacion |
 | Poscondicion | Presionar el boton de "cerrar aplicacion" hace que se cierre la aplicacion. |
-| Mock Up | NN |
+| Mock Up | ![Mock-up Pantalla bienvenida (1)](https://user-images.githubusercontent.com/79289646/118173861-ba5cc980-b3f3-11eb-924c-1dcf538bcee6.png)
+ |
  
 ### Flujo
 
