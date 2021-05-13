@@ -7,4 +7,4 @@
 | [CU05](CU05-Agregar-Articulo-Menu) | Agregar un articulo al menu        | Alta |
 | [CU06](CU06-Agregar-Valor-A-Pagar) | Agregar valor a pagar       | Alta |
 | [CU07](CU07-Persistencia-De-Datos) | Persistencia de datos       | Alta |
-| [CU08](CU08-Persistencia-De-Datos) | Persistencia de datos       | Alta |
+| [CU08](CU08-Realizar-Comentarios) | Realizar Comentarios       | Media |
