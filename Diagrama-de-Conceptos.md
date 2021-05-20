@@ -1,0 +1,1 @@
+![Diagrama de Conceptos](https://user-images.githubusercontent.com/79289646/119034403-e1774600-b973-11eb-807e-23387ae76acc.png)
