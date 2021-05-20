@@ -4,7 +4,7 @@
 |---------|-----------|
 | Nombre | Agregar articulo menu | 
 | Descripcion | Botón de seleccionar que permita agregar el elemento al pedido actual |
-| Datos Entrada | Platillos solicitados por el ususario |
+| Datos Entrada | Platillos solicitados por el usuario, cantidad de articulos del mismo tiupo solicitados por el usuario |
 | Datos Salida | N/A |
 | Actor | Leonel Alejandro Cabanzo |
 | Requerimiento Base | RQ03 |
